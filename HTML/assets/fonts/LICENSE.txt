@@ -1,0 +1,17 @@
+Manrope
+Copyright 2018 The Manrope Project Authors (https://github.com/sharanda/manrope)
+License: SIL Open Font License 1.1
+Source: https://github.com/google/fonts/tree/main/ofl/manrope
+
+Instrument Serif
+Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+License: SIL Open Font License 1.1
+Source: https://github.com/google/fonts/tree/main/ofl/instrumentserif
+
+Both font families are bundled and used under the SIL Open Font License 1.1.
+License text: https://openfontlicense.org/open-font-license-official-text/
+
+IBM Plex Mono
+Copyright 2017 IBM Corp. All rights reserved.
+License: SIL Open Font License 1.1
+Source: https://github.com/google/fonts/tree/main/ofl/ibmplexmono
